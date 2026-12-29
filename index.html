@@ -587,10 +587,10 @@ input[type=range]{flex:1;accent-color:var(--gold);height:8px}
     volume = parseInt(this.value,10)/100; store('fw_volume', String(Math.round(volume*100)));
     ensureAudio(); applyVolume();
   });
-  var nick = store('fw_nick_v2') || '大坚果';
+  var nick = store('fw_nick_v3') || '大坚果啊';
   $('nick').value = nick; $('nickShow').textContent = nick;
   $('nick').addEventListener('input',function(){
-    nick = this.value.trim() || '未填写'; store('fw_nick_v2', nick); $('nickShow').textContent = nick;
+    nick = this.value.trim() || '未填写'; store('fw_nick_v3', nick); $('nickShow').textContent = nick;
   });
 
   // 点屏幕：巨型礼花 + 引擎烟花；滑动：星火与雪花涡旋
